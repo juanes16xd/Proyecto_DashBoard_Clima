@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weathering with you</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script src="scripts/main.js" type="module"></script>      
+</head>
+<body>
+    <h1>Weathering with you</h1>
+    <p>Bienvenido a weathering with you, tu página de confianza para consultar el pronostico climatico</p>
+    <form id="formulario de busqueda">
+      <input type="text" id="ciudad" placeholder="Ingrese la ciudad a buscar" aria-label="Ciudad">
+      <button type="submit" id="btn-buscar">Buscar</button>  
+      <button type="button" id="btn-celsius">C°</button>
+      <button type="button" id="btn-Fahrenheit">F°</button>  
+    </form>
+
+    <p id="estado" role ="status"></p>
+
+    <section id="resultados"></section>
+    <section id="clima"></section>
+
+    <section>
+        <h2>Historial de búsqueda</h2>
+        <ul id="lista-historial"></ul>
+    </section>
+</body>
+</html>
