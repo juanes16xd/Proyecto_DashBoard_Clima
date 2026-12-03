@@ -1,5 +1,5 @@
-export const Geocoding_URL = "https://open-meteo.com/en/docs/geocoding-api"
-export const Weather_URL = "https://open-meteo.com/en/docs"
+export const Geocoding_URL = "https://geocoding-api.open-meteo.com/v1/search";
+export const Weather_URL = "https://api.open-meteo.com/v1/forecast";
 
 export const claveHistorial = "clima.historial";
 export const claveUnidad = "clima.unidad";
