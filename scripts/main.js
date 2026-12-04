@@ -47,6 +47,9 @@ async function manejarBusqueda(evento) {
     }
 }
 resultados.addEventListener("click", (evento) => {
+    const boton = evento.target.closest("button[data-indice]");
+    if(!boton) return;
+    
 seleccionarCiudad(ciudadesEncontradas[Number(boton.dataset.indice)]);
 });
 

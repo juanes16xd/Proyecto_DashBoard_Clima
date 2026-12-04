@@ -24,9 +24,9 @@ export function mostrarListaCiudades(contenedor,ciudades) {
         const ubicacion = document.createElement("span");
         ubicacion.textContent = describirUbicacion(ciudad);
 
-        boton.appendChild(nombre, ubicacion);
+        boton.append(nombre, ubicacion);
         item.append(boton);
-        lista.append(indice);
+        lista.append(item);
     });
     contenedor.append(titulo, lista);
 }
