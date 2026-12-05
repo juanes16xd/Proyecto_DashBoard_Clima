@@ -25,3 +25,7 @@ export function mostrarClima(contenedor, ciudad, clima) {
 
     contenedor.append(tarjeta);
 }
+
+export function limpiarClima(contenedor) {
+    contenedor.innerHTML = "";
+}
