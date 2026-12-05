@@ -7,4 +7,4 @@ export const claveUnidad = "clima.unidad";
 export const maximoHistorial = 5;
 export const minimoDeCaracteres = 2;
 export const maximoDeResultados = 10;
-export const unidadPorDefecto = "C°";
+export const unidadPorDefecto = "celsius";
